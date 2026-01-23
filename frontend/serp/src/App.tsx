@@ -16,6 +16,7 @@ import { msalInstance } from "./msalInstance"
 import SignInPage from "./components/pages/SignInPage"
 import UploadPage from "./components/pages/UploadPage"
 import MergePage from "./components/pages/MergePage"
+import SendUpPage from "./components/pages/SendUpPage"
 import TopicInfoMstPage from "./components/pages/TopicInfoMstPage"
 import SystemMenu from "./components/pages/SystemMenu"
 import Footer from "./components/parts/Footer"
@@ -70,6 +71,14 @@ const AppContent: React.FC = () => {
 					element={
 						<ProtectedRoute>
 							<MergePage />
+						</ProtectedRoute>
+					}
+				/>
+				<Route
+					path="/SendUpPage"
+					element={
+						<ProtectedRoute>
+							<SendUpPage />
 						</ProtectedRoute>
 					}
 				/>

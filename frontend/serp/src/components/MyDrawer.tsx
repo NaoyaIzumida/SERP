@@ -161,6 +161,23 @@ export const MyDrawer = (props: Props) => {
 										</ListItemIcon>
 										<ListItemText primary="MERGE" />
 									</ListItemButton>
+
+									{/* 月締めメニュー > SendUP */}
+									<ListItemButton
+										component={NavLink}
+										to={"/SendUpPage"}
+										sx={{
+											pl: 3,
+											'&[aria-current="page"]': { bgcolor: lightBlue["50"] },
+										}}
+										onClick={() => setOpened(!isOpened)}
+										end
+									>
+										<ListItemIcon>
+											<MergeOutlinedIcon />
+										</ListItemIcon>
+										<ListItemText primary="SENDUP" />
+									</ListItemButton>
 								</List>
 							</Collapse>
 						</>
