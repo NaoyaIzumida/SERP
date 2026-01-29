@@ -21,6 +21,9 @@ import SystemMenu from "./components/pages/SystemMenu"
 import Footer from "./components/parts/Footer"
 import "./App.css"
 import { theme } from "./theme/theme"
+import ShouhiPage from "./components/pages/ConsumptionPage"
+import PurchasePage from "./components/pages/PurchasePage"
+import ConsumptionPage from "./components/pages/ConsumptionPage"
 
 const AppContent: React.FC = () => {
 	const { isAuthenticated } = useAuth()
@@ -70,6 +73,22 @@ const AppContent: React.FC = () => {
 					element={
 						<ProtectedRoute>
 							<MergePage />
+						</ProtectedRoute>
+					}
+				/>
+				<Route
+					path="/PurchasePage"
+					element={
+						<ProtectedRoute>
+							<PurchasePage />
+						</ProtectedRoute>
+					}
+				/>
+				<Route
+					path="/ConsumptionPage"
+					element={
+						<ProtectedRoute>
+							<ConsumptionPage />
 						</ProtectedRoute>
 					}
 				/>

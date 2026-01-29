@@ -161,6 +161,40 @@ export const MyDrawer = (props: Props) => {
 										</ListItemIcon>
 										<ListItemText primary="MERGE" />
 									</ListItemButton>
+
+									{/* 月締めメニュー > 仕入 */}
+									<ListItemButton
+										component={NavLink}
+										to={"/PurchasePage"}
+										sx={{
+											pl: 3,
+											'&[aria-current="page"]': { bgcolor: lightBlue["50"] },
+										}}
+										onClick={() => setOpened(!isOpened)}
+										end
+									>
+										<ListItemIcon>
+											<MergeOutlinedIcon />
+										</ListItemIcon>
+										<ListItemText primary="仕入登録" />
+									</ListItemButton>
+
+									{/* 月締めメニュー > 消費登録 */}
+									<ListItemButton
+										component={NavLink}
+										to={"/ConsumptionPage"}
+										sx={{
+											pl: 3,
+											'&[aria-current="page"]': { bgcolor: lightBlue["50"] },
+										}}
+										onClick={() => setOpened(!isOpened)}
+										end
+									>
+										<ListItemIcon>
+											<MergeOutlinedIcon />
+										</ListItemIcon>
+										<ListItemText primary="消費登録" />
+									</ListItemButton>
 								</List>
 							</Collapse>
 						</>
