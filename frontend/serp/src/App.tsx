@@ -14,6 +14,7 @@ import { MsalProvider } from "@azure/msal-react"
 import { msalInstance } from "./msalInstance"
 // import pages
 import SignInPage from "./components/pages/SignInPage"
+import Sample from "./components/pages/Sample"
 import UploadPage from "./components/pages/UploadPage"
 import MergePage from "./components/pages/MergePage"
 import TopicInfoMstPage from "./components/pages/TopicInfoMstPage"
@@ -40,7 +41,8 @@ const AppContent: React.FC = () => {
 			</menuContext.Provider>
 
 			<Routes>
-				<Route path="/" element={<SignInPage />} />
+			<Route path="/" element={<Sample />} />
+				<Route path="/SignIn" element={<SignInPage />} />
 				<Route
 					path="/SystemMenu"
 					element={
@@ -73,6 +75,7 @@ const AppContent: React.FC = () => {
 						</ProtectedRoute>
 					}
 				/>
+				<Route path="/SamplePage" element={<Sample />} />
 			</Routes>
 		</>
 	)

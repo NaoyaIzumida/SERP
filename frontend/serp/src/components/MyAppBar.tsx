@@ -53,14 +53,10 @@ export const MyAppBar = ({ isAuthenticated = false }: Props) => {
 						</IconButton>
 					)}
 					<img src={logo} alt="SCI" height="60" />
-					{isAuthenticated && (
-						<Typography variant="h6" noWrap component="div" sx={{ display: "block" }}>
-							{systemContext.system === eSystemType.GETSUJI
-								? "月締め処理システム："
-								: ""}
-							{systemContext.title} （v {import.meta.env.VITE_APP_VERSION}）
-						</Typography>
-					)}
+					<Typography variant="h6" noWrap component="div" sx={{ display: "block" }}>
+						{systemContext.system === eSystemType.GETSUJI ? "在庫管理システム：" : ""}
+						{systemContext.title} （v {import.meta.env.VITE_APP_VERSION}）
+					</Typography>
 					{isAuthenticated && authContext.user?.display_name && (
 						<Box
 							sx={{
