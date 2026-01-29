@@ -56,7 +56,7 @@ export const MyAppBar = ({ isAuthenticated = false }: Props) => {
 					{isAuthenticated && (
 						<Typography variant="h6" noWrap component="div" sx={{ display: "block" }}>
 							{systemContext.system === eSystemType.GETSUJI
-								? "販売管理システム：通貨チャージ（v 1.0.0）" // 月締め処理システム：
+								? "販売管理システム：品出し登録（v 1.0.0）" // 月締め処理システム：
 								: ""}
 							{/* {systemContext.title} （v {import.meta.env.VITE_APP_VERSION}） */}
 						</Typography>
