@@ -17,7 +17,6 @@ import SignInPage from "./components/pages/SignInPage"
 import UploadPage from "./components/pages/UploadPage"
 import MergePage from "./components/pages/MergePage"
 import SendUpPage from "./components/pages/SendUpPage"
-import TopicInfoMstPage from "./components/pages/TopicInfoMstPage"
 import SystemMenu from "./components/pages/SystemMenu"
 import Footer from "./components/parts/Footer"
 import "./App.css"
@@ -47,14 +46,6 @@ const AppContent: React.FC = () => {
 					element={
 						<ProtectedRoute>
 							<SystemMenu />
-						</ProtectedRoute>
-					}
-				/>
-				<Route
-					path="/TopicInfoMstPage"
-					element={
-						<ProtectedRoute>
-							<TopicInfoMstPage />
 						</ProtectedRoute>
 					}
 				/>
